@@ -3,10 +3,11 @@ Data
 ## API
 
 ### 1. create a player
-* URL: /players
+* URL: `/players`
 * Method: POST
 * Parameters: 
-```{
+```
+{
   "name": "Foo Bar",
   "loginId": "foobar",
   "password": "xxxxxxxxxx"
@@ -22,7 +23,7 @@ Data
 ```
 
 ### 2. get a player
-* URL: /players/\<playerId\>
+* URL: `/players/\<playerId\>`
 * Method: GET
 * Parameter: 
   * playerId 
@@ -36,7 +37,7 @@ Data
 ```
 
 ### 3. get player list
-* URL: /players
+* URL: `/players`
 * Method: GET
 * Response:
 ```
@@ -50,7 +51,7 @@ Data
 ```
 
 ### 4. Add a single match
-* URL: /singlemathes
+* URL: `/singlemathes`
 * Method: POST
 * Paramter: 
 ```
@@ -67,20 +68,19 @@ Data
   },
   ...
 ],
-
 }
 ```
 
 ### 5. get a single match by match id
-* URL: /singlematches/\<matchId>
+* URL: `/singlematches/\<matchId>`
 * Method: GET
 * Parameters: 
   * matchId
 
 
 ### 6. get single match by players
-Get a list of single match the player(s) participated on the given date.
-* URL: /singlemathes
+Get a list of single matches the player(s) participated on the given date.
+* URL: `/singlemathes`
 * Method: GET
 * Parameters: 
   * playerIds
