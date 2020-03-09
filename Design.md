@@ -41,7 +41,8 @@ Data
 * Method: GET
 * Response:
 ```
-[{
+[
+{
   "playerId":1,
   "name": "Foo Bar"
   "loginId": "foobar"
